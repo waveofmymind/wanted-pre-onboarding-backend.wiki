@@ -15,9 +15,6 @@
 ```
 게시글 삭제시 불필요
 ```
-
-PUT 요청이기 때문에 title, content 모두 필수
-
 ## Response
 
 {
