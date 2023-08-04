@@ -16,7 +16,7 @@
 ```
 
 ## Response
-
+```
 {
     "user_email": "작성자 이메일",
     "created_at": "게시글 작성 시간",
@@ -24,6 +24,7 @@
     "title": "게시글 제목",
     "content": "게시글 내용"
 }
+```
 
 ## Status
 
